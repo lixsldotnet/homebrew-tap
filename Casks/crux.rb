@@ -1,7 +1,7 @@
 # Written by scripts/brew-cask.py of Crux's repository for each release; an edit here is overwritten.
 cask "crux" do
-  version "0.9.6"
-  sha256 "2a177739b49902bcd98d365c3e8a5564bdc8986b30c2339d64a3c781bfc9d8f1"
+  version "0.9.7"
+  sha256 "90346966d3e4dd322c1ce885880f65cfb5426a86748987d30427e19bdbce234b"
 
   url "https://crux.lixsl.net/releases/#{version}/crux-#{version}-macos-arm64.zip"
   name "Crux"
